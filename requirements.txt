@@ -1,0 +1,6 @@
+streamlit
+matplotlib
+numpy
+scipy
+warnings
+datetime
