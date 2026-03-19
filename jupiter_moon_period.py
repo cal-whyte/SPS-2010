@@ -39,13 +39,13 @@ def fit_moon_period(times_days, distances, moon_name):
     moon_name = moon_name.lower().strip()
 
     if moon_name == "ganymede":
-        P_min, P_max = 2.0, 10.0
+        P_min, P_max = 5.0, 10.0
     elif moon_name == "callisto":
         P_min, P_max = 10.0, 15.0
     elif moon_name == "io":
-        P_min, P_max = 0.5, 5.0
+        P_min, P_max = 0.5, 3.0
     elif moon_name == "europa":
-        P_min, P_max = 1.0, 6.0
+        P_min, P_max = 1.0, 5.0
     else:
         raise ValueError("Must be one of Jupiter's moons")
 
